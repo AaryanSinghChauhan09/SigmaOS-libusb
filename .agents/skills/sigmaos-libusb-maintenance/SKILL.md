@@ -1,6 +1,6 @@
 ---
 name: sigmaos-libusb-maintenance
-description: Maintain SigmaOS-libusb (system): SigmaOS SigmaOS-libusb component
+description: "Maintain SigmaOS-libusb (system): SigmaOS SigmaOS-libusb component"
 ---
 
 # SigmaOS-libusb Maintenance & Parity Skill
