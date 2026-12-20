@@ -3,7 +3,7 @@ name = "SigmaOS-libusb"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS SigmaOS-libusb component"
+description = "libusb — execution plan CLI"
 upstream = []
 
 [contract]
