@@ -1,6 +1,6 @@
 # SigmaOS-libusb
 
-SigmaOS SigmaOS-libusb component
+libusb — execution plan CLI.
 
 ## Overview
 
