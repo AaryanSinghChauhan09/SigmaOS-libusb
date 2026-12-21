@@ -7,7 +7,7 @@ description = "libusb — execution plan CLI"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-libusb"]
 depends_on = []
 
 [maturity]
