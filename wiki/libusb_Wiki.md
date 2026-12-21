@@ -1,6 +1,6 @@
 # SigmaOS-libusb Component Wiki
 
-SigmaOS SigmaOS-libusb component
+libusb — execution plan CLI
 
 ## Component contract
 
