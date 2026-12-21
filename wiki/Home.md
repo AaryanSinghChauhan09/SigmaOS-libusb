@@ -4,7 +4,7 @@ libusb — execution plan CLI.
 
 ## Overview
 
-`SigmaOS-libusb` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-libusb` — libusb — execution plan CLI. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
