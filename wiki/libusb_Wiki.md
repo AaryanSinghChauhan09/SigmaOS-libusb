@@ -4,7 +4,7 @@ libusb — execution plan CLI
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-libusb`
 - **Maturity:** Implemented
 - **Language:** rust
 
