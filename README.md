@@ -1,6 +1,6 @@
 # SigmaOS-libusb
 
-- **Description:** libusb — execution plan CLI
+- **Description:** Execution plan CLI
 - **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~367 non-empty LOC
 - **Tests:** `tests/` present

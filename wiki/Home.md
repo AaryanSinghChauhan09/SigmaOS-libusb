@@ -1,10 +1,10 @@
 # SigmaOS-libusb
 
-libusb — execution plan CLI.
+Execution plan CLI.
 
 ## Overview
 
-`SigmaOS-libusb` — libusb — execution plan CLI. It follows the fleet-wide
+`SigmaOS-libusb` — Execution plan CLI. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

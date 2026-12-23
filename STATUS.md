@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** libusb — execution plan CLI
+- **Description:** Execution plan CLI
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-libusb` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

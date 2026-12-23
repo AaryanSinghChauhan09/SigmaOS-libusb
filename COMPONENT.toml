@@ -3,7 +3,7 @@ name = "SigmaOS-libusb"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "libusb — execution plan CLI"
+description = "Execution plan CLI"
 license = "GPL-3.0-or-later"
 upstream = []
 
